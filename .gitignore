@@ -1,0 +1,3 @@
+# Settings files hold secrets: never commit them (example.env is the template)
+.env*
+!.envrc
