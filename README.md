@@ -4,6 +4,11 @@ An example project that compares three ways to store a project's settings
 and secrets (API tokens, passwords) so they stay out of git, and in two of
 the three, off disk entirely.
 
+> [!NOTE]
+> I've created a tool called
+> [secrets](https://github.com/webcoyote/secrets): one command that does what
+> this repo's scripts do, for all three methods.
+
 ## TL;DR
 
 | Method | Where the secrets live | Scripts |
